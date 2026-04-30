@@ -1,0 +1,169 @@
+/* ============================================ */
+/* TODO: Selectores básicos                     */
+/* ============================================ */
+
+/* Selector de etiqueta */
+body {
+    margin: 0;                     /* Elimina espacio por defecto */
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fef9e8;    /* Fondo cálido similar al de la receta */
+    color: #2c3e50;
+}
+
+/* Selector de clase (contenedor principal) */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Selector descendente: aplica a h1 dentro de .header */
+.header h1 {
+    color: indianred;
+    border-bottom: 2px solid #ffa500;
+    display: inline-block;
+}
+
+/* Selector múltiple: afecta a h2 y p */
+h2, p {
+    margin-bottom: 10px;
+}
+
+/* ============================================ */
+/* TODO: Modelo de caja                         */
+/* ============================================ */
+
+.card {
+    border: solid 2px rgb(227, 150, 150);
+    padding: 15px;
+    margin: 10px 0;
+    width: 200px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ============================================ */
+/* TODO: BEM (Bloque, Elemento, Modificador)    */
+/* ============================================ */
+
+/* Bloque: card */
+.card_title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Modificador: card--highlight */
+.card--highlight {
+    background-color: brown;
+    color: white;
+}
+
+/* ============================================ */
+/* TODO: Propiedades de posición                */
+/* ============================================ */
+
+.header {
+    position: relative;   /* Contenedor relativo para posicionar elementos absolutos */
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+.header_title {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 0 0 0 10px;
+    font-size: 0.8rem;
+}
+
+/* ============================================ */
+/* TODO: Display (Flexbox)                      */
+/* ============================================ */
+
+.main {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* ============================================ */
+/* TODO: Grid                                   */
+/* ============================================ */
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;  /* 2 columnas iguales */
+    background-color: cornflowerblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+/* ============================================ */
+/* Estilos adicionales para la receta (no obligatorios, pero útiles) */
+/* ============================================ */
+
+/* Imágenes responsivas */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.receta-imagen {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Estilos para ingredientes y pasos */
+.ingredientes, .pasos {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    flex: 1;
+}
+
+/* Botón */
+button {
+    background-color: #b22222;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+button:hover {
+    background-color: #8b1a1a;
+}
+
+/* Enlaces */
+a {
+    color: #b22222;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+    .footer {
+        grid-template-columns: 1fr;
+    }
+}
